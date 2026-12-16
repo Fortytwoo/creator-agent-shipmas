@@ -1,0 +1,71 @@
+{
+  "creator": "Demo Creator",
+  "topics": [
+    "AI tools: beginner mistakes",
+    "AI tools: 3 tools I actually use",
+    "AI tools: before/after case",
+    "AI tools: audience Q&A",
+    "AI tools: weekly recap + next goal"
+  ],
+  "copy": [
+    {
+      "hook": "Stop doing AI tools the hard way.",
+      "body": "I'm Demo Creator. Here are 3 things that changed my results for indie hackers.",
+      "cta": "Comment your biggest blocker."
+    },
+    {
+      "hook": "I tested it for 7 days.",
+      "body": "Day 1 vs day 7, what worked, what flopped, exact numbers.",
+      "cta": "Save this for your next post."
+    },
+    {
+      "hook": "Nobody tells beginners this.",
+      "body": "The AI tools shortcut I wish I knew earlier, in 30 seconds.",
+      "cta": "Follow for part 2."
+    }
+  ],
+  "schedule": [
+    {
+      "day": 1,
+      "platform": "Douyin",
+      "topic": "AI tools: beginner mistakes",
+      "time": "19:30"
+    },
+    {
+      "day": 2,
+      "platform": "Xiaohongshu",
+      "topic": "AI tools: 3 tools I actually use",
+      "time": "19:30"
+    },
+    {
+      "day": 3,
+      "platform": "X",
+      "topic": "AI tools: before/after case",
+      "time": "19:30"
+    },
+    {
+      "day": 4,
+      "platform": "Douyin",
+      "topic": "AI tools: audience Q&A",
+      "time": "19:30"
+    },
+    {
+      "day": 5,
+      "platform": "Xiaohongshu",
+      "topic": "AI tools: weekly recap + next goal",
+      "time": "19:30"
+    },
+    {
+      "day": 6,
+      "platform": "X",
+      "topic": "AI tools: beginner mistakes",
+      "time": "19:30"
+    },
+    {
+      "day": 7,
+      "platform": "Douyin",
+      "topic": "AI tools: 3 tools I actually use",
+      "time": "19:30"
+    }
+  ]
+}
