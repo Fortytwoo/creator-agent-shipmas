@@ -1,0 +1,11 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>CreatorAgent Demo</title><style>body{font-family:system-ui;max-width:800px;margin:40px auto;padding:0 20px;line-height:1.5}input{width:100%;padding:10px;margin:6px 0 14px}button{padding:12px 20px;font-size:16px;cursor:pointer}pre{background:#111;color:#eee;padding:16px;overflow:auto;border-radius:8px}</style>
+<h1>🎄 CreatorAgent</h1><p>Public demo — no login, no API key. Enter a creator profile, get 5 topics, 3 copy drafts and a 7-day schedule.</p>
+<label>Name<input id=name value="Demo Creator"></label><label>Niche<input id=niche value="AI tools"></label>
+<label>Audience<input id=audience value="indie hackers"></label><label>Platforms (comma separated)<input id=platforms value="Douyin,Xiaohongshu,X"></label>
+<button onclick=run()>Generate plan</button><pre id=out>Click Generate plan…</pre>
+<script>function run(){const n=name.value,ni=niche.value,a=audience.value,p=platforms.value.split(',').map(s=>s.trim()).filter(Boolean);
+const topics=[ni+": beginner mistakes",ni+": 3 tools I actually use",ni+": before/after case",ni+": audience Q&A",ni+": weekly recap + next goal"];
+const copy=[{hook:"Stop doing "+ni+" the hard way.",body:"I'm "+n+". Here are 3 things that changed my results for "+a+".",cta:"Comment your biggest blocker."},{hook:"I tested it for 7 days.",body:"Day 1 vs day 7, what worked, what flopped, exact numbers.",cta:"Save this for your next post."},{hook:"Nobody tells beginners this.",body:"The "+ni+" shortcut I wish I knew earlier, in 30 seconds.",cta:"Follow for part 2."}];
+const schedule=topics.concat(topics).slice(0,7).map((t,i)=>({day:i+1,platform:p[i%p.length],topic:t,time:"19:30"}));
+out.textContent=JSON.stringify({creator:n,topics,copy,schedule},null,2)}run()</script></html>
